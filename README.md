@@ -12,10 +12,10 @@ The Grand Library of Sapience is a Windows desktop archive for [Achaea](https://
 
 ## News
 
-- To use an existing collection of saved posts, open **Settings → Archive → Browse**, choose the folder containing the post files, and use **Scan all post files** for the first import. For an archive ZIP, choose **Import ZIP**.
+- To use an existing collection of saved posts, open **Settings → Archive → Browse**, choose the folder containing the post files, and use **Scan all post files** to index the files already on your PC. This scan makes no website requests. For an archive ZIP, choose **Import ZIP**.
 - Choose a board, then search by title, author, body, or post number. To view a range, enter something like `1000-1150` and choose **All fields** or **Post #**.
 - In Offline mode, newly added posts show **Unread**. Opening a post clears its tag. Right-click a board and choose **Mark all as read** to clear the entire board.
-- Use **Check for new posts** to check the latest 40 posts per public board. To have the app repeat that check while it runs, enable the 30-minute option in **Settings → Website**.
+- Use **Check for new posts** to check the latest 40 posts per public board on the Achaea website. This check skips posts already in your archive. To have the app repeat that check while it runs, enable the 30-minute option in **Settings → Website**.
 - Use **New collection** to group posts. Drag a post to a collection or add it through the right-click menu. **Settings → Archive** also offers ZIP export for public boards and PDF export for a board and post range. Each post starts on a fresh PDF page, and longer posts continue across pages.
 
 ## Library
@@ -51,7 +51,7 @@ Download the optional scripts from the [v0.1.3 release assets](https://github.co
 
 **Check for new posts** adds eligible public posts to the app’s offline index. Use **Settings → Archive → Export archive ZIP** to get portable text files for supported public boards. The Mudlet bridge serves Online News and does not create an offline text file when you open a post.
 
-To save a post yourself, run `READNEWS <board> <post-number>` in Achaea and save its body as a UTF-8 `.txt` file with the metadata below at the top. Use one file per post. Put each board in its own folder and name each file with the post number, such as `News/Public/12345.txt`. Numeric filenames let a regular refresh find the latest files. For older posts or the first import, use **Settings → Archive → Scan all post files**.
+To save a post yourself, run `READNEWS <board> <post-number>` in Achaea and save its body as a UTF-8 `.txt` file with the metadata below at the top. Use one file per post. Put each board in its own folder and name each file with the post number, such as `News/Public/12345.txt`. Numeric filenames let a regular refresh find the latest files. To index files with older post numbers, use **Settings → Archive → Scan all post files**.
 
 ```text
 {{post_number = 12345; post_section = public; post_author = Example Author;

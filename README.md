@@ -1,6 +1,8 @@
+***NOTE*: I have a full repository of the publicly available newsboards, but I am waiting for permission to share them in bulk. If or when I receive permission, expect the repository to be shared.**
+
 # The Grand Library of Sapience
 
-The Grand Library of Sapience is a Windows desktop archive for [Achaea](https://www.achaea.com/). Read and search saved news and library texts, and organize, annotate, or edit copies of your Mudlet session logs. News and Library open in **Offline** mode by default.
+The Grand Library of Sapience is a Windows desktop archive for [Achaea](https://www.achaea.com/). Read and search saved news and library texts, and organize, annotate, or edit copies of your Mudlet session logs. News and Library open in **Offline** mode by default. The online version of the library is not currently available.
 
 ## Download and run
 

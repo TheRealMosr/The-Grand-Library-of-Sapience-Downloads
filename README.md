@@ -45,6 +45,41 @@ Download the optional scripts from the [v0.1.3 release assets](https://github.co
 - `NewsReader.lua` connects the application's **Online News** mode to Mudlet.
 - `LibrarySaver.lua` saves readable items. Use `BLIST` to find an item and `librarysave <item-id>` to capture it. `libsave next` can check out a book and incur the in-game checkout fee.
 
+## Saving files for offline use
+
+### News posts
+
+**Check for new posts** adds eligible public posts to the app’s offline index. Use **Settings → Archive → Export archive ZIP** to get portable text files for supported public boards. The Mudlet bridge serves Online News and does not create an offline text file when you open a post.
+
+To save a post yourself, run `READNEWS <board> <post-number>` in Achaea and save its body as a UTF-8 `.txt` file with the metadata below at the top. Use one file per post. Put each board in its own folder and name each file with the post number, such as `News/Public/12345.txt`. Numeric filenames let a regular refresh find the latest files. For older posts or the first import, use **Settings → Archive → Scan all post files**.
+
+```text
+{{post_number = 12345; post_section = public; post_author = Example Author;
+  post_target = Everyone; post_date = 2026-12-07; post_time = 08:03;
+  post_gamedate = 7th of Glacian, 1020 AF; post_subject = Example announcement}}
+This is the body of the post.
+```
+
+Include `post_number` (a positive integer) and `post_section` (the board name). The author, recipient, real-world date and time, game date, and subject fields are optional. The text after the closing metadata line can be the post body or the full `READNEWS` output.
+
+### Library items
+
+Use `BLIST` to find an item ID and run `librarysave <item-id>` with the optional LibrarySaver script installed. It creates one text file per item under your Achaea Mudlet profile’s `Library` folder, organized by type and author. Use **Refresh Library** after saving. The script writes the metadata and page lengths for you.
+
+If you create a library file by hand, use UTF-8 without a BOM and LF line endings. Start with the item metadata, then add a header and body for each written page. Use `journal`, `manuscript`, `book`, or `scroll` for `item_type`. An item needs an `item_id` and at least one written page. The `bytes` value is the length of the page body in UTF-8 bytes, including any newlines within it and excluding the final LF separator after it. Leave the final LF separator in the file. You can skip unwritten pages.
+
+```text
+{{item_metadata = {"item_id":"journal12345","item_type":"journal","item_author":"Example Author","item_title":"Field notes"}}}
+{{page_number = 1; bytes = 9}}
+Page one.
+{{page_number = 50; bytes = 11}}
+Later note.
+```
+
+### Session logs
+
+Save a Mudlet session as plain text or HTML, then open its folder or import the file from **Logs → Log actions**. Logs need no metadata header. The viewer uses the file extension to decide whether to render HTML or display plain text.
+
 ## Updates and local data
 
 In **Settings → Updates**, select **Check version** or enable **Automatically check for updates**. Automatic checks run shortly after startup and every four hours while the app is open. When a newer stable version is available, the app can open its download page in your browser.

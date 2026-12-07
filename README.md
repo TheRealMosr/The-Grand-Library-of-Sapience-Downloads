@@ -40,7 +40,7 @@ Click the left margin next to a line in **News**, **Library**, or **Logs** to to
 
 Offline browsing and log imports work independently of a live Mudlet connection. **Online News** requires the optional bridge script in your Achaea Mudlet profile and an active connection to Achaea. 
 
-Download the optional scripts from the [v0.1.3 release assets](https://github.com/TheRealMosr/The-Grand-Library-of-Sapience-Downloads/releases/tag/v0.1.3). In the Mudlet script editor for your Achaea profile, create a separate script for each file you want to use, paste in its contents, and save it.
+Download the optional scripts from the [latest release assets](https://github.com/TheRealMosr/The-Grand-Library-of-Sapience-Downloads/releases/latest). In the Mudlet script editor for your Achaea profile, create a separate script for each file you want to use, paste in its contents, and save it.
 
 - `NewsReader.lua` connects the application's **Online News** mode to Mudlet.
 - `LibrarySaver.lua` saves readable items. Use `BLIST` to find an item and `librarysave <item-id>` to capture it. `libsave next` can check out a book and incur the in-game checkout fee.

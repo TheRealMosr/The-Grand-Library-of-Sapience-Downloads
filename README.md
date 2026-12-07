@@ -44,7 +44,6 @@ Download the optional scripts from the [v0.1.3 release assets](https://github.co
 
 - `NewsReader.lua` connects the application's **Online News** mode to Mudlet.
 - `LibrarySaver.lua` saves readable items. Use `BLIST` to find an item and `librarysave <item-id>` to capture it. `libsave next` can check out a book and incur the in-game checkout fee.
-- `CityLogSaver.lua` saves Eleusis general and ambassadorial logs that your character can read. Use `citylog save` for today, `citylog save 1` through `citylog save 10` for a previous day, or `citylog backfill` for all available days. The script writes to the app's configured log folder.
 
 ## Updates and local data
 

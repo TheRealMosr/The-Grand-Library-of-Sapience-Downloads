@@ -38,7 +38,13 @@ Click the left margin next to a line in **News**, **Library**, or **Logs** to to
 
 ## Mudlet integration
 
-Offline browsing and log imports work independently of a live Mudlet connection. **Online News** requires the optional bridge script in your Achaea Mudlet profile and an active connection to Achaea. Library captures and dated Eleusis city or ambassador logs also use optional Mudlet scripts. Those scripts are distributed separately from the public executable.
+Offline browsing and log imports work independently of a live Mudlet connection. **Online News** requires the optional bridge script in your Achaea Mudlet profile and an active connection to Achaea. 
+
+Download the optional scripts from the [v0.1.3 release assets](https://github.com/TheRealMosr/The-Grand-Library-of-Sapience-Downloads/releases/tag/v0.1.3). In the Mudlet script editor for your Achaea profile, create a separate script for each file you want to use, paste in its contents, and save it.
+
+- `NewsReader.lua` connects the application's **Online News** mode to Mudlet.
+- `LibrarySaver.lua` saves readable items. Use `BLIST` to find an item and `librarysave <item-id>` to capture it. `libsave next` can check out a book and incur the in-game checkout fee.
+- `CityLogSaver.lua` saves Eleusis general and ambassadorial logs that your character can read. Use `citylog save` for today, `citylog save 1` through `citylog save 10` for a previous day, or `citylog backfill` for all available days. The script writes to the app's configured log folder.
 
 ## Updates and local data
 

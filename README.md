@@ -7,14 +7,14 @@ The Grand Library of Sapience is a Windows desktop archive for [Achaea](https://
 ## Download and run
 
 1. Open the [latest release](https://github.com/TheRealMosr/The-Grand-Library-of-Sapience-Downloads/releases/latest).
-2. Under **Assets**, download **The-Grand-Library-of-Sapience-win-x64.exe**.
+2. Under **Assets**, download **The-Grand-Library-of-Sapience-win-x64.exe** for the smaller, compressed build. The optional **The-Grand-Library-of-Sapience-win-x64-uncompressed.exe** has the same features.
 3. Run the downloaded file on 64-bit Windows. The executable includes the .NET runtime and runs directly from the folder where you save it.
 
 ## News
 
 - To use an existing collection of saved posts, open **Settings → Archive → Browse**, choose the folder containing the post files, and use **Scan all post files** to index the files already on your PC. This scan makes no website requests. For an archive ZIP, choose **Import ZIP**.
 - Choose a board, then search by title, author, body, or post number. To view a range, enter something like `1000-1150` and choose **All fields** or **Post #**.
-- In Offline mode, newly added posts show **Unread**. Opening a post clears its tag. Right-click a board and choose **Mark all as read** to clear the entire board.
+- In Offline mode, newly added posts appear in italics until opened. When screen reader support is enabled, the news list exposes their unread status to assistive technology. Right-click a board and choose **Mark all as read** to clear the entire board.
 - Use **Check for new posts** to check the latest 40 posts per public board on the Achaea website. This check skips posts already in your archive. To have the app repeat that check while it runs, enable the 30-minute option in **Settings → Website**.
 - Use **New collection** to group posts. Drag a post to a collection or add it through the right-click menu. **Settings → Archive** also offers ZIP export for public boards and PDF export for a board and post range. Each post starts on a fresh PDF page, and longer posts continue across pages.
 

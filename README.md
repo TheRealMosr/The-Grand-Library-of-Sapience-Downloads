@@ -38,12 +38,13 @@ Click the left margin next to a line in **News**, **Library**, or **Logs** to to
 
 ## Mudlet integration
 
-Offline browsing and log imports work independently of a live Mudlet connection. **Online News** requires the optional bridge script in your Achaea Mudlet profile and an active connection to Achaea. 
+Offline browsing and log imports work independently of a live Mudlet connection. **Online News** uses the optional NewsReader bridge and an active connection to Achaea.
 
-Download the optional scripts from the [latest release assets](https://github.com/TheRealMosr/The-Grand-Library-of-Sapience-Downloads/releases/latest). In the Mudlet script editor for your Achaea profile, create a separate script for each file you want to use, paste in its contents, and save it.
+Download the packages from the [latest release assets](https://github.com/TheRealMosr/The-Grand-Library-of-Sapience-Downloads/releases/latest). Open your Achaea profile in Mudlet and drag each downloaded package into the profile window, or install it through **Package Manager**. If you previously pasted in a Lua version, disable that script before installing the matching package.
 
-- `NewsReader.lua` connects the application's **Online News** mode to Mudlet.
-- `LibrarySaver.lua` saves readable items. Use `BLIST` to find an item and `librarysave <item-id>` to capture it. `libsave next` can check out a book and incur the in-game checkout fee.
+- `NewsReader.mpackage` connects the desktop app’s **Online News** view to Mudlet.
+- `LibrarySaver.mpackage` saves readable items. Type `librarysave help` for the complete command list. Use `BLIST` to find an item and `librarysave <item-id>` to capture it. `libsave next` can check out a book and incur the in-game checkout fee.
+- `NewsArchiveExample.mpackage` adds a disabled READNEWS trigger in Mudlet’s Trigger Editor. Open it for a save-on-read example and metadata template. It contains comments only.
 
 ## Saving files for offline use
 

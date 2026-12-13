@@ -38,13 +38,13 @@ Click the left margin next to a line in **News**, **Library**, or **Logs** to to
 
 ## Mudlet integration
 
-Offline browsing and log imports work independently of a live Mudlet connection. **Online News** uses the optional NewsReader bridge and an active connection to Achaea.
+Offline browsing and log imports work independently of a live Mudlet connection. From the [latest release assets](https://github.com/TheRealMosr/The-Grand-Library-of-Sapience-Downloads/releases/latest), download `SapienceMudlet.zip` and install the ZIP directly through **Package Manager** in your Achaea Mudlet profile. If you previously installed separate packages or pasted in their Lua scripts, remove the old packages or disable the old scripts before installing the bundle.
 
-Download the packages from the [latest release assets](https://github.com/TheRealMosr/The-Grand-Library-of-Sapience-Downloads/releases/latest). Open your Achaea profile in Mudlet and drag each downloaded package into the profile window, or install it through **Package Manager**. If you previously pasted in a Lua version, disable that script before installing the matching package.
+- **NewsReader** connects the desktop app’s **Online News** view to Mudlet. Online News requires an active Achaea connection.
+- **LibrarySaver** saves readable items. Type `librarysave help` to see the commands. `libsave next` can check out a book and incur an in-game fee.
+- **NameDB export** requires Svof NameDB in the same profile. Type `ndb exportjson` to save `namedb.json` to the profile folder. Open **NameDB** in the desktop app to browse records by name, fields, or tags. After another export, click **Refresh** in the viewer. Use **Fields** to choose which details appear.
 
-- `NewsReader.mpackage` connects the desktop app’s **Online News** view to Mudlet.
-- `LibrarySaver.mpackage` saves readable items. Type `librarysave help` for the complete command list. Use `BLIST` to find an item and `librarysave <item-id>` to capture it. `libsave next` can check out a book and incur the in-game checkout fee.
-- `NewsArchiveExample.mpackage` adds a disabled READNEWS trigger in Mudlet’s Trigger Editor. Open it for a save-on-read example and metadata template. It contains comments only.
+The separate `NewsArchiveExample.mpackage` contains a disabled READNEWS trigger with comments and example metadata for manual archiving.
 
 ## Saving files for offline use
 
